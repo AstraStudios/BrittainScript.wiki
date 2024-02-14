@@ -1,16 +1,10 @@
-BrittainScript supports lots of basic math, and here you will learn how to use it correctly.
+# BrittainScript supports lots of basic math, and here you will learn how to use it correctly.
 
-#Addition:
+**Addition:**
 In BrittainScript you can do simple and complex addition
-Straight addition:
-[num1] + [num2]
-To pass as an input:
-function<num1 + num2>
-**OR**
-total = <num1 + num2>
-function<total>
+[additionexample.txt](https://github.com/AstraStudios/BrittainScript/files/14275677/additionexample.txt)
 
-##Subtraction:
+**Subtraction**
 Straight subtraction:
 [num1] - [num2]
 For an input it is the same as subtraction:
